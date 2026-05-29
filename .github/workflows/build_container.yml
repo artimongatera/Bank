@@ -164,7 +164,7 @@ jobs:
           cache: maven
 
       - name: Download compiled output
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: compiled-output
 
@@ -341,7 +341,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Download test reports — all shards
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           pattern: test-reports-shard*
           path: all-reports
@@ -361,7 +361,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Download compiled output
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: compiled-output
 
